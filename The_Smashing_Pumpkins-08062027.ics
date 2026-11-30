@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261130T172956Z
+DTSTART:20270608T180000
+DTEND:20270608T200000
+SUMMARY:The Smashing Pumpkins
+TZID:Europe/Berlin
+UID:db18e5d6-dbd0-4eba-9fe3-1e0f38e2c3fb
+URL:https://www.olympiapark.de/de/veranstaltungen/the-smashing-pumpkins--
+ n6317
+DESCRIPTION:
+LOCATION:Olympiahalle
+END:VEVENT
+END:VCALENDAR

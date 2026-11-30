@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261130T172955Z
+DTSTART:20270204T200000
+DTEND:20270204T220000
+SUMMARY:Wor(l)d Connects & FASTFORWARD präsentieren: Kokonelle & ROPA.\, 
+ MARY JANE\, TrueMendous
+TZID:Europe/Berlin
+UID:69ca55bf-deef-4dc3-b742-96bf0d4e1b69
+URL:https://www.muffatwerk.de/de/events/kokonelle-ropa-mary-jane-truemend
+ ous-2027-02-04
+DESCRIPTION:
+LOCATION:Muffathalle
+END:VEVENT
+END:VCALENDAR

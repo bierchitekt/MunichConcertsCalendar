@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261130T172955Z
+DTSTART:20270226T203000
+DTEND:20270226T223000
+SUMMARY:Xol Meissner
+TZID:Europe/Berlin
+UID:e75df87b-38c8-447b-8025-771043018c58
+URL:https://import-export.cc/event/xol-meissner-portable-ambient-live/
+DESCRIPTION:Portable – Ambient live
+LOCATION:Import Export
+END:VEVENT
+END:VCALENDAR

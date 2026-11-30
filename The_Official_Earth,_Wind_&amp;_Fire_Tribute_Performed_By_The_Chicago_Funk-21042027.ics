@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261130T172956Z
+DTSTART:20270421T200000
+DTEND:20270421T220000
+SUMMARY:The Official Earth\, Wind & Fire Tribute Performed By The Chicago
+  Funk
+TZID:Europe/Berlin
+UID:77457b43-8479-43e2-99e0-4af023c12c34
+URL:https://bau.circus-krone.com/veranstaltungen/the-offical-earth-wind-f
+ ire-tribute/
+DESCRIPTION:
+LOCATION:Circus Krone
+END:VEVENT
+END:VCALENDAR
