@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261201T172246Z
+DTSTART:20270512T190000
+DTEND:20270512T210000
+SUMMARY:The Brian Jonestown Massacre
+TZID:Europe/Berlin
+UID:c6d18162-68af-46d3-a1f7-00bd8e23001a
+URL:https://www.nachtwerk.de/konzert/12-05-2027_the-brian-jonestown-massa
+ cre-support-errorr/
+DESCRIPTION:
+LOCATION:Nachtwerk
+END:VEVENT
+END:VCALENDAR
