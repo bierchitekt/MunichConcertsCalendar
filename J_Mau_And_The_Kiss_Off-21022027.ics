@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261202T172236Z
+DTSTART:20270221T190000
+DTEND:20270221T210000
+SUMMARY:J Mau And The Kiss Off
+TZID:Europe/Berlin
+UID:0d526444-f862-42b3-9ed6-9cc0354910d3
+URL:https://www.kafekult.de/wordpress/event/j-mau-and-the-kiss-off-fractu
+ red-form/
+DESCRIPTION:Fractured Form – Kafe Kult
+LOCATION:kafekult
+END:VEVENT
+END:VCALENDAR

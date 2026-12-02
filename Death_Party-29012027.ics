@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261202T172236Z
+DTSTART:20270129T200000
+DTEND:20270129T220000
+SUMMARY:Death Party
+TZID:Europe/Berlin
+UID:43a722e1-2b8e-4a34-9ce9-cf866878ec5a
+URL:https://www.kafekult.de/wordpress/event/death-party-scumbag-roads/
+DESCRIPTION:Scumbag Roads – Kafe Kult
+LOCATION:kafekult
+END:VEVENT
+END:VCALENDAR
