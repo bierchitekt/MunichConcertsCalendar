@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261205T172259Z
+DTSTART:20270228T170000
+DTEND:20270228T190000
+SUMMARY:Contact
+TZID:Europe/Berlin
+UID:1ba3af45-6d5e-47ea-9e0d-3087887f7cc9
+URL:https://muenchen.motorworld.de/veranstaltungen/contact-x-paracek-invi
+ tes/
+DESCRIPTION:
+LOCATION:Zenith
+END:VEVENT
+END:VCALENDAR
