@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261207T172237Z
+DTSTART:20270110T160000
+DTEND:20270110T180000
+SUMMARY:Defiance
+TZID:Europe/Berlin
+UID:da3105a2-b073-4af6-aa63-6c55651c5955
+URL:https://www.kafekult.de/wordpress/event/defiance-split-minus-youth/
+DESCRIPTION:Split \,  Minus Youth – Kafe Kult
+LOCATION:kafekult
+END:VEVENT
+END:VCALENDAR
