@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261208T172240Z
+DTSTART:20271104T200000
+DTEND:20271104T220000
+SUMMARY:Septicflesh + Old Man's Child
+TZID:Europe/Berlin
+UID:1f6f48d9-2c6b-4189-aede-8ac1126b0067
+URL:https://www.muffatwerk.de/de/events/septicflesh-old-man-s-child-2027-
+ 11-04
+DESCRIPTION:
+LOCATION:Muffathalle
+END:VEVENT
+END:VCALENDAR

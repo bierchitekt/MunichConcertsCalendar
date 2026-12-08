@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261208T172240Z
+DTSTART:20270607T190000
+DTEND:20270607T210000
+SUMMARY:THE TOY DOLLS
+TZID:Europe/Berlin
+UID:52d06053-1fb6-4dfa-8c83-d0fde70822c1
+URL:https://www.nachtwerk.de/konzert/07-06-2027_the-toy-dolls-support-red
+ -dons-praesentiert-von-ox-fanzine-und-livegigs-de-und-away-from-life/
+DESCRIPTION:RED DONS
+LOCATION:Nachtwerk
+END:VEVENT
+END:VCALENDAR
