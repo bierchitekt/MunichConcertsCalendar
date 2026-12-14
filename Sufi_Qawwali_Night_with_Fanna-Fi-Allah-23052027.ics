@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261214T172235Z
+DTSTART:20270523T200000
+DTEND:20270523T220000
+SUMMARY:Sufi Qawwali Night with Fanna-Fi-Allah
+TZID:Europe/Berlin
+UID:38a7ea10-3522-4aab-9268-5a2150f30c77
+URL:https://www.muffatwerk.de/de/events/sufi-qawwali-night-with-fanna-fi-
+ allah-2027-05-23
+DESCRIPTION:
+LOCATION:Muffathalle
+END:VEVENT
+END:VCALENDAR
