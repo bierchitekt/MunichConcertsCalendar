@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261217T172254Z
+DTSTART:20270425T193000
+DTEND:20270425T213000
+SUMMARY:Legion Of The Damned
+TZID:Europe/Berlin
+UID:7442f6a4-5434-4181-87d3-461a92e5df00
+URL:https://www.feierwerk.de/konzert-kulturprogramm/detail/25-04-2027_leg
+ ion-of-the-damned-eradicator-white-mantis
+DESCRIPTION:Legion Of The Damned\, Eradicator\, White Mantis
+LOCATION:Feierwerk
+END:VEVENT
+END:VCALENDAR

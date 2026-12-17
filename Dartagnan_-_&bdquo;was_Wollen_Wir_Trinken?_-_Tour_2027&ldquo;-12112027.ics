@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261217T172254Z
+DTSTART:20271112T175000
+DTEND:20271112T195000
+SUMMARY:Dartagnan - „was Wollen Wir Trinken? - Tour 2027“
+TZID:Europe/Berlin
+UID:4ec8afb1-ad08-450a-8038-6ba8c3423ff1
+URL:https://www.backstage.eu/event/a31dab72-3bbb-4f5f-b1ff-e3a3600dac13
+DESCRIPTION:
+LOCATION:Tonhalle (werksviertel Mitte)
+END:VEVENT
+END:VCALENDAR

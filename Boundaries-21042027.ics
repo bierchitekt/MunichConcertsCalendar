@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261217T172254Z
+DTSTART:20270421T183000
+DTEND:20270421T203000
+SUMMARY:Boundaries
+TZID:Europe/Berlin
+UID:db752b5a-856d-4091-800e-4bb445644792
+URL:https://www.eventfabrik-muenchen.de/event/boundaries-2/
+DESCRIPTION:The Callous Daoboys\, Heavensgate\, Crowquill
+LOCATION:EventFabrik
+END:VEVENT
+END:VCALENDAR
