@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261221T172256Z
+DTSTART:20271218T190000
+DTEND:20271218T210000
+SUMMARY:Night of the Proms
+TZID:Europe/Berlin
+UID:d1910bb6-b7a5-40ea-886a-ad15a47a2f03
+URL:https://www.olympiapark.de/de/veranstaltungen/night-of-the-proms-n636
+ 3
+DESCRIPTION:
+LOCATION:Olympiahalle
+END:VEVENT
+END:VCALENDAR

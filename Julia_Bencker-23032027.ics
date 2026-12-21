@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261221T172256Z
+DTSTART:20270323T180000
+DTEND:20270323T200000
+SUMMARY:Julia Bencker
+TZID:Europe/Berlin
+UID:d052af97-b7bd-4993-bece-40506ee98e4c
+URL:https://www.feierwerk.de/konzert-kulturprogramm/detail/23-03-2027_wor
+ kshop-ableton-live-advanced-julia-bencker-0
+DESCRIPTION:Julia Bencker
+LOCATION:Feierwerk
+END:VEVENT
+END:VCALENDAR
