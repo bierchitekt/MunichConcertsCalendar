@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+PRODID:-//Events Calendar//iCal4j 1.0//EN
+VERSION:2.0
+BEGIN:VEVENT
+DTSTAMP:20261223T172237Z
+DTSTART:20271108T200000
+DTEND:20271108T220000
+SUMMARY:Gustl Gala – Das Benefizkonzert!
+TZID:Europe/Berlin
+UID:387890ca-4b2a-4d71-b116-12b01c8b89f2
+URL:https://bau.circus-krone.com/veranstaltungen/gustl-gala-das-benefizko
+ nzert/
+DESCRIPTION:
+LOCATION:Circus Krone
+END:VEVENT
+END:VCALENDAR
